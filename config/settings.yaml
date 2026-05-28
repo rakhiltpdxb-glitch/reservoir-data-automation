@@ -1,0 +1,12 @@
+validation:
+  min_pressure_psi: 0
+  max_pressure_psi: 15000
+  min_temperature_c: -20
+  max_temperature_c: 180
+  min_depth_m: 0
+  max_depth_m: 10000
+
+output:
+  cleaned_csv: cleaned_gauge_data.csv
+  cleaned_excel: cleaned_gauge_data.xlsx
+  summary_json: processing_summary.json
